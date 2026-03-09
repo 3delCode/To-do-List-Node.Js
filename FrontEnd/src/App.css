@@ -1,0 +1,183 @@
+/* src/App.css */
+.app {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #4a5568;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.subtitle {
+  color: #718096;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  text-align: center;
+  padding: 50px;
+}
+
+.spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Error Message */
+.error-message {
+  background: #fff5f5;
+  color: #c53030;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #c53030;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* إضافة أنماط للأخطاء */
+.error-container {
+  background: #fff5f5;
+  border-left: 4px solid #f56565;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideIn 0.3s ease;
+}
+
+.error-container.network {
+  background: #fffbeb;
+  border-left-color: #ed8936;
+}
+
+.error-container.server {
+  background: #fff5f5;
+  border-left-color: #f56565;
+}
+
+.error-container.validation {
+  background: #fffff0;
+  border-left-color: #ecc94b;
+}
+
+.error-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.error-icon {
+  font-size: 1.5rem;
+  color: #f56565;
+}
+
+.error-container.network .error-icon {
+  color: #ed8936;
+}
+
+.error-container.server .error-icon {
+  color: #f56565;
+}
+
+.error-container.validation .error-icon {
+  color: #ecc94b;
+}
+
+.error-text h4 {
+  color: #2d3748;
+  margin-bottom: 5px;
+  font-size: 1rem;
+}
+
+.error-text p {
+  color: #718096;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.retry-button {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  margin-left: 15px;
+}
+
+.retry-button:hover {
+  background: #3182ce;
+  transform: translateY(-2px);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* تحسينات SweetAlert */
+.swal2-popup {
+  font-family: 'Poppins', sans-serif;
+  border-radius: 15px !important;
+}
+
+.swal2-title {
+  color: #2d3748 !important;
+  font-size: 1.3rem !important;
+}
+
+.swal2-confirm {
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  padding: 10px 20px !important;
+}
+
+.swal2-toast {
+  border-radius: 10px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+  background: white !important;
+}
+
+.swal2-toast .swal2-title {
+  font-size: 0.9rem !important;
+}
